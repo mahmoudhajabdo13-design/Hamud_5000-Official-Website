@@ -1,0 +1,2123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Official website of Hamud_5000. Find my YouTube, Twitch, TikTok and Discord here.">
+    <meta name="author" content="Hamud_5000">
+
+    <title>Hamud_5000 | Official Website</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================================
+   GENERAL SETTINGS
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #05070a;
+    color: #ffffff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   COLORS
+========================================================= */
+
+:root {
+    --background: #05070a;
+    --background-light: #0a0e14;
+    --card: #0d1219;
+    --card-light: #111923;
+
+    --blue: #42b9ff;
+    --blue-light: #8bd8ff;
+    --blue-dark: #087dbd;
+
+    --white: #ffffff;
+    --text-gray: #aeb8c4;
+    --border: rgba(66, 185, 255, 0.18);
+
+    --shadow: 0 0 35px rgba(66, 185, 255, 0.08);
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+
+    background: rgba(5, 7, 10, 0.92);
+
+    border-bottom: 1px solid var(--border);
+
+    backdrop-filter: blur(12px);
+
+    z-index: 1000;
+}
+
+.nav-container {
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+
+/* Navigation */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigation a {
+    color: var(--text-gray);
+
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    transition: color 0.3s ease;
+}
+
+
+/* Mobile menu button */
+
+.menu-button {
+    display: none;
+
+    background: transparent;
+    border: none;
+
+    color: var(--white);
+
+    font-size: 1.8rem;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   HERO / HOME
+========================================================= */
+
+.hero {
+    position: relative;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 120px 0 80px;
+
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+
+    text-align: center;
+
+    z-index: 2;
+}
+
+
+/* Profile */
+
+.hero-image {
+    width: 150px;
+    height: 150px;
+
+    margin: 0 auto 25px;
+
+    border-radius: 50%;
+
+    padding: 4px;
+
+    background: linear-gradient(
+        135deg,
+        var(--blue),
+        transparent
+    );
+
+    box-shadow: 0 0 45px rgba(66, 185, 255, 0.25);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    background: var(--card);
+}
+
+
+/* Hero text */
+
+.small-title {
+    color: var(--blue);
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+
+    line-height: 1.1;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-description {
+    color: var(--blue-light);
+
+    font-size: 1.2rem;
+
+    margin-bottom: 15px;
+}
+
+.hero-text {
+    max-width: 650px;
+
+    margin: 0 auto 30px;
+
+    color: var(--text-gray);
+
+    font-size: 1rem;
+}
+
+
+/* Hero background glow */
+
+.hero-glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(90px);
+
+    opacity: 0.15;
+
+    pointer-events: none;
+}
+
+.glow-one {
+    width: 400px;
+    height: 400px;
+
+    background: var(--blue);
+
+    top: 10%;
+    left: -150px;
+
+    animation: glowMove 8s ease-in-out infinite;
+}
+
+.glow-two {
+    width: 350px;
+    height: 350px;
+
+    background: var(--blue);
+
+    right: -120px;
+    bottom: 5%;
+
+    animation: glowMove 10s ease-in-out infinite reverse;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 45px;
+
+    padding: 10px 20px;
+
+    border-radius: 8px;
+
+    background: var(--blue);
+
+    color: #031018;
+
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    border: 1px solid var(--blue);
+
+    cursor: pointer;
+}
+
+.hero-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.youtube-button {
+    background: #ff3333;
+    border-color: #ff3333;
+    color: white;
+}
+
+.twitch-button {
+    background: #9146ff;
+    border-color: #9146ff;
+    color: white;
+}
+
+.tiktok-button {
+    background: #111111;
+    border-color: var(--blue);
+    color: white;
+}
+
+.discord-button {
+    background: #5865f2;
+    border-color: #5865f2;
+    color: white;
+}
+
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+.section {
+    position: relative;
+
+    padding: 100px 0;
+}
+
+.section-dark {
+    background: var(--background-light);
+}
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 55px;
+}
+
+.section-title p {
+    color: var(--blue);
+
+    font-size: 0.8rem;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+}
+
+.section-title h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.section-title h2 span {
+    color: var(--blue);
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.card {
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: 15px;
+
+    box-shadow: var(--shadow);
+}
+
+
+/* =========================================================
+   ABOUT ME
+========================================================= */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 30px;
+
+    align-items: stretch;
+}
+
+.about-image {
+    min-height: 450px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+}
+
+.about-image img {
+    width: 280px;
+    height: 280px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid var(--blue);
+
+    box-shadow: 0 0 40px rgba(66, 185, 255, 0.2);
+}
+
+.about-content {
+    padding: 40px;
+}
+
+.about-content h3 {
+    font-size: 1.8rem;
+
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: var(--text-gray);
+
+    margin-bottom: 15px;
+}
+
+.info-list {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+.info-item {
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 15px;
+
+    background: var(--card-light);
+
+    border-radius: 8px;
+
+    border: 1px solid var(--border);
+}
+
+.info-item strong {
+    color: var(--blue);
+
+    font-size: 0.8rem;
+
+    margin-bottom: 3px;
+}
+
+.info-item span {
+    color: var(--text-gray);
+
+    font-size: 0.85rem;
+}
+
+
+/* =========================================================
+   SOCIALS
+========================================================= */
+
+.social-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.social-card {
+    padding: 30px;
+
+    text-align: center;
+}
+
+.social-icon {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background: rgba(66, 185, 255, 0.1);
+
+    color: var(--blue);
+
+    font-size: 1.8rem;
+
+    border: 1px solid var(--border);
+}
+
+.social-card h3 {
+    font-size: 1.3rem;
+
+    margin-bottom: 5px;
+}
+
+.social-card p {
+    color: var(--text-gray);
+
+    font-size: 0.85rem;
+
+    margin-bottom: 15px;
+}
+
+.social-card .button {
+    margin-top: 5px;
+
+    width: 100%;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.content-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.content-card {
+    padding: 30px;
+
+    text-align: center;
+}
+
+.content-icon {
+    font-size: 2.5rem;
+
+    margin-bottom: 15px;
+}
+
+.content-card h3 {
+    font-size: 1.25rem;
+
+    margin-bottom: 10px;
+}
+
+.content-card p {
+    color: var(--text-gray);
+
+    font-size: 0.9rem;
+}
+
+
+/* =========================================================
+   FAVORITES
+========================================================= */
+
+.favorites-grid {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 15px;
+}
+
+.favorite-card {
+    padding: 25px 15px;
+
+    text-align: center;
+}
+
+.favorite-card span {
+    display: block;
+
+    font-size: 2rem;
+
+    margin-bottom: 12px;
+}
+
+.favorite-card h3 {
+    font-size: 1rem;
+
+    margin-bottom: 5px;
+}
+
+.favorite-card p {
+    color: var(--text-gray);
+
+    font-size: 0.8rem;
+}
+
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.stat-card {
+    padding: 35px 20px;
+
+    text-align: center;
+}
+
+.stat-icon {
+    display: block;
+
+    color: var(--blue);
+
+    font-size: 2rem;
+
+    margin-bottom: 10px;
+}
+
+.stat-card h3 {
+    font-size: 2.2rem;
+
+    color: var(--white);
+
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    color: var(--text-gray);
+
+    font-size: 0.85rem;
+}
+
+
+/* =========================================================
+   DISCORD
+========================================================= */
+
+.discord-layout {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+    align-items: start;
+}
+
+.discord-info {
+    padding: 45px;
+
+    text-align: center;
+}
+
+.discord-big-icon {
+    width: 80px;
+    height: 80px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background: #5865f2;
+
+    font-size: 2.2rem;
+
+    box-shadow: 0 0 35px rgba(88, 101, 242, 0.25);
+}
+
+.discord-info h3 {
+    font-size: 1.8rem;
+
+    margin-bottom: 15px;
+}
+
+.discord-info p {
+    color: var(--text-gray);
+
+    margin-bottom: 15px;
+}
+
+.discord-main-button {
+    background: #5865f2;
+
+    border-color: #5865f2;
+
+    color: white;
+
+    margin-top: 10px;
+}
+
+.discord-widget {
+    padding: 20px;
+
+    overflow: hidden;
+}
+
+.discord-widget h3 {
+    text-align: center;
+
+    margin-bottom: 15px;
+}
+
+.discord-widget iframe {
+    display: block;
+
+    width: 100%;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-card {
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 50px;
+
+    text-align: center;
+}
+
+.contact-icon {
+    font-size: 3rem;
+
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    font-size: 1.8rem;
+
+    margin-bottom: 10px;
+}
+
+.contact-card > p {
+    color: var(--text-gray);
+
+    margin-bottom: 25px;
+}
+
+.contact-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+    background: #030507;
+
+    border-top: 1px solid var(--border);
+
+    padding-top: 60px;
+}
+
+.footer-container {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr;
+
+    gap: 50px;
+
+    padding-bottom: 50px;
+}
+
+.footer-brand p {
+    color: var(--text-gray);
+
+    margin-top: 10px;
+
+    max-width: 300px;
+}
+
+.footer-links,
+.footer-socials {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.footer h3 {
+    color: var(--white);
+
+    font-size: 1rem;
+
+    margin-bottom: 10px;
+}
+
+.footer-links a,
+.footer-socials a {
+    color: var(--text-gray);
+
+    font-size: 0.85rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border);
+
+    min-height: 70px;
+
+    padding: 15px 5%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: var(--text-gray);
+
+    font-size: 0.8rem;
+}
+
+.back-to-top {
+    border: 1px solid var(--border);
+
+    background: var(--card);
+
+    color: var(--blue);
+
+    padding: 8px 15px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes glowMove {
+
+    0% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(30px, 30px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .navigation a {
+        font-size: 0.8rem;
+    }
+
+    .social-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .favorites-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 750px) {
+
+    .header {
+        height: 70px;
+    }
+
+    .nav-container {
+        height: 70px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .navigation {
+        position: absolute;
+
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+
+        padding: 20px;
+
+        display: none;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 0;
+
+        background: #070a0e;
+
+        border-bottom: 1px solid var(--border);
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        padding: 13px 10px;
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+
+        font-size: 0.9rem;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding-top: 120px;
+    }
+
+    .hero-image {
+        width: 120px;
+        height: 120px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+
+        width: 100%;
+
+        max-width: 300px;
+
+        margin: 0 auto;
+    }
+
+    .hero-buttons .button {
+        width: 100%;
+    }
+
+
+    /* Sections */
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .section-title {
+        margin-bottom: 35px;
+    }
+
+
+    /* About */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        min-height: 300px;
+    }
+
+    .about-image img {
+        width: 210px;
+        height: 210px;
+    }
+
+    .about-content {
+        padding: 25px;
+    }
+
+    .info-list {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Socials */
+
+    .social-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Content */
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Favorites */
+
+    .favorites-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    /* Stats */
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    /* Discord */
+
+    .discord-layout {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Contact */
+
+    .contact-card {
+        padding: 30px 20px;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+    }
+
+    .contact-buttons .button {
+        width: 100%;
+    }
+
+
+    /* Footer */
+
+    .footer-container {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero-text {
+        font-size: 0.9rem;
+    }
+
+    .favorites-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .discord-widget {
+        padding: 10px;
+    }
+
+    .discord-widget iframe {
+        height: 450px;
+    }
+
+}
+
+/* =========================================================
+   SECTION ANIMATION
+========================================================= */
+
+.section {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.section.section-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero {
+    opacity: 1;
+    transform: none;
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER / NAVIGATION
+    ========================== -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                Hamud<span>_5000</span>
+            </a>
+
+            <button class="menu-button" id="menuButton" aria-label="Open menu">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#socials">Social-Media links</a>
+                <a href="#content">My Content</a>
+                <a href="#favorites">Favorites</a>
+                <a href="#stats">My Stats</a>
+                <a href="#discord">Discord</a>
+                <a href="#contact">Contact me</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             HOME
+        ========================== -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-glow glow-one"></div>
+            <div class="hero-glow glow-two"></div>
+
+            <div class="container hero-content">
+
+                <div class="hero-image">
+                    <img src="Discord Server.jpg" alt="Hamud_5000 profile picture">
+                </div>
+
+                <p class="small-title">Welcome my Hamudis</p>
+
+                <h1>
+                    Yo Guys its me <span>Hamud_5000</span>
+                </h1>
+
+                <p class="hero-description">
+                    Content Creator • Gaming • Entertainment
+                </p>
+
+                <p class="hero-text">
+                    Yo how is it going my Hamudis.
+                    What yall can see here is my own website where, everyone can see/look up things about me,
+                    And just for the people who will tell me to stop being like this and always starting something new.
+                    Sorry that i can do things you cannot.
+                    And to my Supporters, thank yall for the support.
+                    Yall will get somethin back for the support one day when i am worldwide known.
+                    I dont want to take to much time from yall, so just see the website.
+                    See yall in my next video or short.
+                    Your Hamud_5000
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="https://www.youtube.com/@Hamud_5000" class="button youtube-button" target="_blank">
+                        ▶ YouTube
+                    </a>
+
+                    <a href="https://www.twitch.tv/hamud_5000" class="button twitch-button" target="_blank">
+                        🟣 Twitch
+                    </a>
+
+                    <a href="https://www.tiktok.com/@hamud_5000.real.one?is_from_webapp=1&sender_device=pc" class="button tiktok-button" target="_blank">
+                        ♪ TikTok
+                    </a>
+
+                    <a href="#" class="button discord-button" target="_blank">
+                        💬 Discord
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT ME
+        ========================== -->
+
+        <section id="about" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p>GET TO KNOW ME</p>
+
+                    <h2>About <span>Me</span></h2>
+
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-image card">
+
+                        <img src="Discord Server.jpg" alt="This my pfp">
+
+                    </div>
+
+                    <div class="about-content card">
+
+                        <h3>About Me</h3>
+
+                        <p>
+                            Yo whats up, I am Hamud_5000, and i really like gaming, mtb and making content.
+                        </p>
+
+                        <p>
+                            I have very much content and that over many platforms, like YouTube, Twitch, TikTok and Discord of course.
+                            Where anyone can contact me.
+                        </p>
+
+                        <div class="info-list">
+
+                            <div class="info-item">
+                                <strong>My name</strong>
+                                <span>Hamud_5000</span>
+                            </div>
+
+                            <div class="info-item">
+                                <strong>Content</strong>
+                                <span>Gaming / Edits / Entertainment</span>
+                            </div>
+
+                            <div class="info-item">
+                                <strong>Favorite Games</strong>
+                                <span>Roblox, Minecraft, Fortnite, Brawl Stars</span>
+                            </div>
+
+                            <div class="info-item">
+                                <strong>Hobbies</strong>
+                                <span>Gaming, Mtb, Reading and Coding</span>
+                            </div>
+
+                            <div class="info-item">
+                                <strong>Creator Since</strong>
+                                <span>2026</span>
+                            </div>
+
+                            <div class="info-item">
+                                <strong>My Goal</strong>
+                                <span>Get 1 mil followers on every platform i make content on.</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SOCIALS
+        ========================== -->
+
+        <section id="socials" class="section section-dark">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p>This is where you can find my content</p>
+
+                    <h2>My <span>Socials</span></h2>
+
+                </div>
+
+                <div class="social-grid">
+
+                    <!-- YouTube -->
+
+                    <article class="social-card card">
+
+                        <div class="social-icon">
+                            ▶
+                        </div>
+
+                        <h3>YouTube</h3>
+
+                        <p>@Hamud_5000</p>
+
+                        <p>
+                            Gaming videos, edits and entertaining content.
+                        </p>
+
+                        <a href="https://www.youtube.com/@Hamud_5000" class="button">
+                            Visit YouTube
+                        </a>
+
+                    </article>
+
+
+                    <!-- Twitch -->
+
+                    <article class="social-card card">
+
+                        <div class="social-icon">
+                            ●
+                        </div>
+
+                        <h3>Twitch</h3>
+
+                        <p>@Hamud_5000</p>
+
+                        <p>
+                            Live streams and gaming content.
+                        </p>
+
+                        <a href="#https://www.twitch.tv/hamud_5000" class="button">
+                            Visit Twitch
+                        </a>
+
+                    </article>
+
+
+                    <!-- TikTok -->
+
+                    <article class="social-card card">
+
+                        <div class="social-icon">
+                            ♪
+                        </div>
+
+                        <h3>TikTok</h3>
+
+                        <p>@Hamud_5000</p>
+
+                        <p>
+                            Short videos, clips and edits.
+                        </p>
+
+                        <a href="https://www.tiktok.com/@hamud_5000.real.one?is_from_webapp=1&sender_device=pc" class="button">
+                            Visit TikTok
+                        </a>
+
+                    </article>
+
+
+                    <!-- Discord -->
+
+                    <article class="social-card card">
+
+                        <div class="social-icon">
+                            💬
+                        </div>
+
+                        <h3>Discord</h3>
+
+                        <p>the kind Helpers</p>
+
+                        <p>
+                            Join the community and chat with other members.
+                        </p>
+
+                        <a href="#" class="button">
+                            Join Discord
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTENT
+        ========================== -->
+
+        <section id="content" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p>This is whate i make</p>
+
+                    <h2>My <span>Content</span></h2>
+
+                </div>
+
+                <div class="content-grid">
+
+                    <article class="content-card card">
+
+                        <div class="content-icon">
+                            🎮
+                        </div>
+
+                        <h3>Gaming</h3>
+
+                        <p>
+                            Gaming videos, clips and streams
+                            of my favorite games.
+                        </p>
+
+                    </article>
+
+
+                    <article class="content-card card">
+
+                        <div class="content-icon">
+                            🎬
+                        </div>
+
+                        <h3>Edits</h3>
+
+                        <p>
+                            Anime, Legends, Gaming.
+                        </p>
+
+                    </article>
+
+
+                    <article class="content-card card">
+
+                        <div class="content-icon">
+                            😂
+                        </div>
+
+                        <h3>Entertainment</h3>
+
+                        <p>
+                            Funny Videos
+                        </p>
+
+                    </article>
+
+
+                    <article class="content-card card">
+
+                        <div class="content-icon">
+                            ➕
+                        </div>
+
+                        <h3>More</h3>
+
+                        <p>
+                            More content can be added here
+                            in the future.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FAVORITES
+        ========================== -->
+
+        <section id="favorites" class="section section-dark">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p>For the intested ones, here is a little bit more about me.</p>
+
+                    <h2>My <span>Favorites</span></h2>
+
+                </div>
+
+                <div class="favorites-grid">
+
+                    <div class="favorite-card card">
+
+                        <span>🎮</span>
+
+                        <h3>Favorite Game</h3>
+
+                        <p>Roblox, Minecraft, Fortnite, Brawl Stars</p>
+
+                    </div>
+
+
+                    <div class="favorite-card card">
+
+                        <span>🎵</span>
+
+                        <h3>Favorite Music</h3>
+
+                        <p>I dont have a favourite song or type, its always random.</p>
+
+                    </div>
+
+
+                    <div class="favorite-card card">
+
+                        <span>🎨</span>
+
+                        <h3>Favorite Color</h3>
+
+                        <p>Light Blue</p>
+
+                    </div>
+
+
+                    <div class="favorite-card card">
+
+                        <span>🚲</span>
+
+                        <h3>Favorite Hobby</h3>
+
+                        <p>Gaming and Mtb</p>
+
+                    </div>
+
+
+                    <div class="favorite-card card">
+
+                        <span>🕹️</span>
+
+                        <h3>Gaming Genre</h3>
+
+                        <p>Idk</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CREATOR STATS
+        ========================== -->
+
+        <section id="stats" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p>This is my Community</p>
+
+                    <h2>Creator <span>Stats</span></h2>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card card">
+
+                        <span class="stat-icon">▶</span>
+
+                        <h3 id="youtubeSubscribers">1080</h3>
+
+                        <p>Youtube Subs</p>
+
+                    </div>
+
+
+                    <div class="stat-card card">
+
+                        <span class="stat-icon">●</span>
+
+                        <h3 id="twitchFollowers">0</h3>
+
+                        <p>Twitch Followers</p>
+
+                    </div>
+
+
+                    <div class="stat-card card">
+
+                        <span class="stat-icon">♪</span>
+
+                        <h3 id="tiktokFollowers">1</h3>
+
+                        <p>TikTok Followers</p>
+
+                    </div>
+
+
+                    <div class="stat-card card">
+
+                        <span class="stat-icon">💬</span>
+
+                        <h3 id="discordMembers">0</h3>
+
+                        <p>Discord Server will come soon</p>
+
+                        <p>Discord Members</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             DISCORD
+        ========================== -->
+
+        <section id="discord" class="section section-dark">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p>Join my Community</p>
+
+                    <h2>My <span>Discord</span></h2>
+
+                </div>
+
+                <div class="discord-layout">
+
+                    <div class="discord-info card">
+
+                        <div class="discord-big-icon">
+                            💬
+                        </div>
+
+                        <h3>the kind Helpers</h3>
+
+                        <p>
+                            Join my Discord community and
+                            hang out with other members.
+                        </p>
+
+                        <p>
+                            You can chat, play games and
+                            stay up to date with the community.
+                        </p>
+
+                        <a
+                            href="#"
+                            class="button discord-main-button"
+                            target="_blank"
+                        >
+                            Join Discord
+                        </a>
+
+                    </div>
+
+
+                    <div class="discord-widget card">
+
+                        <h3>Discord Server</h3>
+
+                        <!-- Replace the iframe below with your Discord widget -->
+
+                        <iframe
+                            src="https://discord.com/widget?id=1529550456211243129&theme=dark"
+                            width="100%"
+                            height="500"
+                            allowtransparency="true"
+                            frameborder="0"
+                            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+                            title="Discord Server Widget"
+                        ></iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+
+        <section id="contact" class="section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <p>Start to speak with me.</p>
+
+                    <h2>Contact <span>Me</span></h2>
+
+                </div>
+
+                <div class="contact-card card">
+
+                    <div class="contact-icon">
+                        📩
+                    </div>
+
+                    <h3>Do you want to chat with me?</h3>
+
+                    <p>
+                        You can speak her with me
+                    </p>
+
+                    <div class="contact-buttons">
+
+                        <a href="https://www.youtube.com/@Hamud_5000" class="button">
+                            YouTube
+                        </a>
+
+                        <a href="https://www.twitch.tv/hamud_5000" class="button">
+                            Twitch
+                        </a>
+
+                        <a href="https://www.tiktok.com/@hamud_5000.real.one?is_from_webapp=1&sender_device=pc" class="button">
+                            TikTok
+                        </a>
+
+                        <a href="#" class="button">
+                            Discord
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    Hamud<span>_5000</span>
+                </a>
+
+                <p>
+                    Thanks for visiting my website!
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#socials">Socials</a>
+                <a href="#content">Content</a>
+                <a href="#favorites">Favorites</a>
+                <a href="#stats">Stats</a>
+                <a href="#discord">Discord</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="footer-socials">
+
+                <h3>Socials</h3>
+
+                <a href="https://www.youtube.com/@Hamud_5000" target="_blank">YouTube</a>
+                <a href="https://www.twitch.tv/hamud_5000" target="_blank">Twitch</a>
+                <a href="https://www.tiktok.com/@hamud_5000.real.one?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
+                <a href="#" target="_blank">Discord</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> Hamud_5000.
+                All rights reserved.
+            </p>
+
+            <button id="backToTop" class="back-to-top">
+                ↑ Back to Top
+            </button>
+
+        </div>
+
+    </footer>
+
+    <script>
+        /* =========================================================
+   MOBILE NAVIGATION
+========================================================= */
+
+const menuButton = document.getElementById("menuButton");
+const navigation = document.getElementById("navigation");
+
+menuButton.addEventListener("click", function () {
+
+    navigation.classList.toggle("active");
+
+});
+
+
+/* =========================================================
+   CLOSE MOBILE MENU AFTER CLICKING A LINK
+========================================================= */
+
+const navigationLinks = document.querySelectorAll(".navigation a");
+
+navigationLinks.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        navigation.classList.remove("active");
+
+    });
+
+});
+
+
+/* =========================================================
+   CURRENT YEAR
+========================================================= */
+
+const currentYear = document.getElementById("currentYear");
+
+const year = new Date().getFullYear();
+
+currentYear.textContent = year;
+
+
+/* =========================================================
+   BACK TO TOP BUTTON
+========================================================= */
+
+const backToTop = document.getElementById("backToTop");
+
+backToTop.addEventListener("click", function () {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
+
+
+/* =========================================================
+   CREATOR STATS
+========================================================= */
+
+/*
+    Change the numbers below whenever you want.
+
+    Example:
+
+    youtubeSubscribers = 1500
+    twitchFollowers = 300
+    tiktokFollowers = 2500
+    discordMembers = 150
+
+*/
+
+const creatorStats = {
+
+    youtubeSubscribers: 0,
+
+    twitchFollowers: 0,
+
+    tiktokFollowers: 0,
+
+    discordMembers: 0
+
+};
+
+
+/* =========================================================
+   DISPLAY CREATOR STATS
+========================================================= */
+
+document.getElementById("youtubeSubscribers").textContent =
+    creatorStats.youtubeSubscribers.toLocaleString();
+
+document.getElementById("twitchFollowers").textContent =
+    creatorStats.twitchFollowers.toLocaleString();
+
+document.getElementById("tiktokFollowers").textContent =
+    creatorStats.tiktokFollowers.toLocaleString();
+
+document.getElementById("discordMembers").textContent =
+    creatorStats.discordMembers.toLocaleString();
+
+
+/* =========================================================
+   SIMPLE SECTION ANIMATION
+========================================================= */
+
+const sections = document.querySelectorAll(".section");
+
+const observerOptions = {
+    threshold: 0.15
+};
+
+const sectionObserver = new IntersectionObserver(function (
+    entries,
+    observer
+) {
+
+    entries.forEach(function (entry) {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("section-visible");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, observerOptions);
+
+
+sections.forEach(function (section) {
+
+    sectionObserver.observe(section);
+
+});
+
+
+/* =========================================================
+   CLOSE MOBILE MENU WHEN SCREEN GETS BIGGER
+========================================================= */
+
+window.addEventListener("resize", function () {
+
+    if (window.innerWidth > 750) {
+
+        navigation.classList.remove("active");
+
+    }
+
+});
+
+
+/* =========================================================
+   DISCORD WIDGET
+========================================================= */
+
+/*
+    Your Discord server ID is already inside the iframe
+    in index.html.
+
+    Server ID:
+    1529550456211243129
+
+    You normally do NOT need to change anything here.
+*/
+
+
+/* =========================================================
+   CONSOLE MESSAGE
+========================================================= */
+
+console.log("Hamud_5000 website loaded successfully!");
+
+console.log("Website uses HTML, CSS and JavaScript only.");
+    </script>
+
+</body>
+</html>
